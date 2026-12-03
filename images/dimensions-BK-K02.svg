@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">BK-K02: Kissenhülle, 45 cm breit und 45 cm hoch</title>
+  <desc id="desc">Schematische Illustration mit Beispielmaßen. Form und Maßlinien bilden das Seitenverhältnis aus den Katalogdaten ab. Muster und Materialdarstellung sind frei illustriert, keine Produktfotografie.</desc>
+  <defs>
+    <clipPath id="piece"><rect x="165" y="160" width="570" height="570" rx="26"/></clipPath>
+    <pattern id="geometry" width="180" height="210" patternUnits="userSpaceOnUse">
+      <rect width="180" height="210" fill="#37352f"/>
+      <path d="M-15 32H68V90H153V152H195M-15 180H38V118H112V60H195" fill="none" stroke="#e9dfc9" stroke-width="15"/>
+      <path d="M83 171h22m-11-11v22" fill="none" stroke="#e9dfc9" stroke-width="8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5d574b" stroke-width="1.5"/></marker>
+  </defs>
+  <rect width="1000" height="1000" fill="#f2eee5"/>
+  <text x="500" y="78" fill="#5d574b" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" letter-spacing="3">BK-K02 · KISSENHÜLLE</text>
+  <g clip-path="url(#piece)"><rect x="165" y="160" width="570" height="570" fill="url(#geometry)"/></g>
+  <rect x="165" y="160" width="570" height="570" rx="26" fill="none" stroke="#6f6859" stroke-width="3"/>
+  <rect x="177" y="172" width="546" height="546" rx="17" fill="none" stroke="#b7ac95" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <g fill="none" stroke="#5d574b" stroke-width="1.7">
+    <path d="M165 742V795M735 742V795M747 160H806M747 730H806"/>
+    <path d="M170 782H730" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M793 165V725" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#37352f" font-family="Arial,sans-serif" font-size="25" text-anchor="middle">
+    <rect x="385" y="765" width="130" height="35" fill="#f2eee5"/>
+    <text x="450" y="791">45 cm</text>
+    <text x="824" y="454" transform="rotate(-90 824 454)">45 cm</text>
+  </g>
+  <text x="500" y="901" fill="#5d574b" text-anchor="middle" font-family="Arial,sans-serif" font-size="23">Schematische Illustration · Beispielmaße</text>
+  <text x="500" y="941" fill="#5d574b" text-anchor="middle" font-family="Arial,sans-serif" font-size="19">Freies Muster · kein Foto eines tatsächlichen Stücks</text>
+</svg>

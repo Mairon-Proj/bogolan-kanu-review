@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">BK-W04: Wandtextil, 120 cm breit und 180 cm hoch</title>
+  <desc id="desc">Schematische Illustration mit Beispielmaßen. Form und Maßlinien bilden das Seitenverhältnis aus den Katalogdaten ab. Muster und Materialdarstellung sind frei illustriert, keine Produktfotografie.</desc>
+  <defs>
+    <clipPath id="piece"><rect x="246.66" y="140" width="406.67" height="610" rx="2"/></clipPath>
+    <pattern id="geometry" width="180" height="210" patternUnits="userSpaceOnUse">
+      <rect width="180" height="210" fill="#37352f"/>
+      <path d="M-15 32H68V90H153V152H195M-15 180H38V118H112V60H195" fill="none" stroke="#e9dfc9" stroke-width="15"/>
+      <path d="M83 171h22m-11-11v22" fill="none" stroke="#e9dfc9" stroke-width="8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#5d574b" stroke-width="1.5"/></marker>
+  </defs>
+  <rect width="1000" height="1000" fill="#f2eee5"/>
+  <text x="500" y="78" fill="#5d574b" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" letter-spacing="3">BK-W04 · WANDTEXTIL</text>
+  <g clip-path="url(#piece)"><rect x="246.66" y="140" width="406.67" height="610" fill="url(#geometry)"/></g>
+  <rect x="246.66" y="140" width="406.67" height="610" rx="2" fill="none" stroke="#6f6859" stroke-width="3"/>
+  
+  <g fill="none" stroke="#5d574b" stroke-width="1.7">
+    <path d="M246.66 762V815M653.33 762V815M665.33 140H724.33M665.33 750H724.33"/>
+    <path d="M251.66 802H648.33" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M711.33 145V745" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#37352f" font-family="Arial,sans-serif" font-size="25" text-anchor="middle">
+    <rect x="385" y="785" width="130" height="35" fill="#f2eee5"/>
+    <text x="450" y="811">120 cm</text>
+    <text x="742.33" y="454" transform="rotate(-90 742.33 454)">180 cm</text>
+  </g>
+  <text x="500" y="901" fill="#5d574b" text-anchor="middle" font-family="Arial,sans-serif" font-size="23">Schematische Illustration · Beispielmaße</text>
+  <text x="500" y="941" fill="#5d574b" text-anchor="middle" font-family="Arial,sans-serif" font-size="19">Freies Muster · kein Foto eines tatsächlichen Stücks</text>
+</svg>
